@@ -1,5 +1,3 @@
-Welcome to the toll-google-maps wiki!
-
 # Welcome to the [TollGuru toll-google-maps](https://github.com/mapup/toll-google-maps) wiki!
 </br>
 
